@@ -81,7 +81,7 @@ function App(){
 
       <section className="contact section-pad" id="contact">
         <div className="container contact-grid"><div><div className="section-kicker">ابدأ مشروعك معنا <span>06</span></div><h2>طريقك يبدأ<br/><em>باتصال.</em></h2><p>للتواصل والاستعلام عن خدمات شركة سيناز للمقاولات، يسعدنا استقبال اتصالك.</p></div>
-          <div className="contact-box"><span className="contact-label">اتصل بنا مباشرة</span>{phoneNumbers.map((n,i)=><div className="phone-row" key={n}><div><small>{i === 2 ? 'رقم مؤمن' : `رقم التواصل ${i+1}`}</small><b dir="ltr">{n}</b></div><div className="phone-actions"><a href={`tel:${n}`} aria-label={`اتصال ${n}`}><Phone/></a><a href={whatsapp(n)} target="_blank" rel="noreferrer" aria-label={`واتساب ${n}`}><MessageCircle/></a></div></div>)}<small className="contact-hint">يمكنك الاتصال أو مراسلتنا عبر واتساب.</small></div>
+          <div className="contact-box"><span className="contact-label">اتصل بنا مباشرة</span>{phoneNumbers.map((n,i)=><div className="phone-row" key={n}><div><small>{i === 2 ? ' رقم التواصل ٣' : `رقم التواصل ${i+1}`}</small><b dir="ltr">{n}</b></div><div className="phone-actions"><a href={`tel:${n}`} aria-label={`اتصال ${n}`}><Phone/></a><a href={whatsapp(n)} target="_blank" rel="noreferrer" aria-label={`واتساب ${n}`}><MessageCircle/></a></div></div>)}<small className="contact-hint">يمكنك الاتصال أو مراسلتنا عبر واتساب.</small></div>
         </div>
       </section>
     </main>
